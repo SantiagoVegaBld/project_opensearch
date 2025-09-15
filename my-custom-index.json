@@ -1,0 +1,9 @@
+POST my-custom-index/_doc
+{
+    "timestamp": "2025-09-12T10:00:000",
+    "location": "Colombia",
+    "event_type": "login",
+    "status": "succes",
+    "user": "Santiago"
+
+}
